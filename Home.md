@@ -1,7 +1,8 @@
 # YouTube video downloader made with Python
 
 ### It was made to be used directly by the terminal, you can see by the message "Enter your url: "
-![00](https://user-images.githubusercontent.com/98287573/184514725-1c3a8173-1ac1-45c2-9d94-c4b42f22658f.png)
+![00](https://user-images.githubusercontent.com/98287573/184515911-5b3e83e1-ce51-41f8-b77e-a1e718126709.png)
+
 
 ### This is the project file folder, especially the folder where the videos go, empty, as you can see
 ![01](https://user-images.g
