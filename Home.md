@@ -5,7 +5,7 @@
 
 
 ### This is the project file folder, especially the folder where the videos go, empty, as you can see
-![01](https://user-images.g
+![01](https://user-images.githubusercontent.com/98287573/184515944-777fd850-7b72-48c3-91c6-b003c9f0ff8a.png)
 ![02](https://user-images.githubusercontent.com/98287573/184515594-a236f7aa-363a-418e-b1fe-5ccd314932b9.png)
 
 ### Url copied from a random video
